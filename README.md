@@ -16,6 +16,10 @@ I build AI-powered tools, web applications and agent workflows. I'm interested i
 | :--- | :--- | :--- |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | Preserved deterministic Obsidian wikilink order across indexing runs. | [#25193 · Open](https://github.com/run-llama/llama_index/pull/25193) |
 | [CCPM](https://github.com/automazeio/ccpm) | Fixed task reporting, parallel markers and in-progress counts. | [#1034 · Open](https://github.com/automazeio/ccpm/pull/1034) |
+| [Rerankers](https://github.com/AnswerDotAI/rerankers) | Fixed the LangChain compressor extra and adapter import; tested with two Core versions. | [#104 · Open](https://github.com/AnswerDotAI/rerankers/pull/104) |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | Fixed UTF-8 JSON output in the CLI for non-UTF-8 stdout encodings. | [#5715 · Open](https://github.com/HKUDS/LightRAG/pull/5715) |
+
+**Bug report:** [Docling MCP #173](https://github.com/docling-project/docling-mcp/issues/173) (open, reproducible list-generation bug).
 
 My contributions use AI-assisted development with reproducible tests and transparent validation. The links above show the actual upstream status.
 
