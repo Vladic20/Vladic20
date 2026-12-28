@@ -1,21 +1,31 @@
-# 💫 About Me:
-🔍 I’m a 22-year-old blockchain enthusiast actively seeking opportunities in blockchain development.<br><br>💻 I specialize in writing smart contracts in Solidity and have experience building software for EVM-based blockchains.<br><br>🌱 I’m currently working on expanding my expertise in Web3 and node operations.<br><br>⚡ Fun fact: I’m only 22, but already chasing big ambitions in the blockchain space!
+# Vladic
 
+AI developer & creator · Automation · Open source
 
-## 🌐 Socials:
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Vladic_ETH) 
+I build AI-powered tools, web applications and agent workflows. I'm interested in making AI more accessible, practical and affordable, and I also explore blockchain and EVM development.
 
-# 💻 Tech Stack:
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Vladic20&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Vladic20&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Vladic20&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Merged in open source
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | Contribution | Pull request |
+| :--- | :--- | :--- |
+| [Unstructured](https://github.com/Unstructured-IO/unstructured) | Fixed missing bold and italic metadata in nested DOCX tables. Added regression tests; 491 focused tests passed. | [#5068 · Merged](https://github.com/Unstructured-IO/unstructured/pull/5068) |
 
----
-[![](https://visitcount.itsvg.in/api?id=Vladic20&icon=0&color=0)](https://visitcount.itsvg.in)
+## Contributions in review
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | Contribution | Pull request |
+| :--- | :--- | :--- |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | Preserved deterministic Obsidian wikilink order across indexing runs. | [#25193 · Open](https://github.com/run-llama/llama_index/pull/25193) |
+| [CCPM](https://github.com/automazeio/ccpm) | Fixed task reporting, parallel markers and in-progress counts. | [#1034 · Open](https://github.com/automazeio/ccpm/pull/1034) |
+
+My contributions use AI-assisted development with reproducible tests and transparent validation. The links above show the actual upstream status.
+
+## What I work with
+
+- **AI & agents:** LLMs, MCP, agent workflows, AI-assisted development
+- **Development:** Python, TypeScript, JavaScript, Next.js, Flask
+- **Web3:** Solidity, EVM applications
+- **Creative tools:** 3D, motion graphics, AI content
+
+## Connect
+
+[Follow me on X](https://x.com/Vladic_ETH)
