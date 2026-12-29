@@ -15,6 +15,10 @@ I build AI-powered tools, web applications and agent workflows. I'm interested i
 
 | Project | Contribution | Pull request |
 | :--- | :--- | :--- |
+| [gptme](https://github.com/gptme/gptme) | Fixed lost dataset exports for conversation IDs containing regex metacharacters. 213 related tests passed; the reviewer independently reproduced the defect and passed 169 tests. | [#7649 · Approved, awaiting merge](https://github.com/gptme/gptme/pull/7649#pullrequestreview-6541870486) |
+| [Paper Search MCP](https://github.com/openags/paper-search-mcp) | Preserved canonical DBLP record keys so distinct publications no longer share an identifier. 1,070 deterministic tests passed. | [#176 · Open](https://github.com/openags/paper-search-mcp/pull/176) |
+| [arXiv MCP Server](https://github.com/blazickjp/arxiv-mcp-server) | Corrected Unicode case-folded search offsets and section attribution. 660 tests passed. | [#326 · Open](https://github.com/blazickjp/arxiv-mcp-server/pull/326) |
+| [Cost Xray](https://github.com/tigerless-labs/cost-xray) | Fixed wheel packaging to include agent adapters; tested installed CLI and 319 tests on each of three Python versions. | [#71 · Open](https://github.com/tigerless-labs/cost-xray/pull/71) |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | Preserved deterministic Obsidian wikilink order across indexing runs. | [#25193 · Open](https://github.com/run-llama/llama_index/pull/25193) |
 | [CCPM](https://github.com/automazeio/ccpm) | Fixed task reporting, parallel markers and in-progress counts. | [#1034 · Open](https://github.com/automazeio/ccpm/pull/1034) |
 | [Rerankers](https://github.com/AnswerDotAI/rerankers) | Fixed the LangChain compressor extra and adapter import; tested with two Core versions. | [#104 · Open](https://github.com/AnswerDotAI/rerankers/pull/104) |
