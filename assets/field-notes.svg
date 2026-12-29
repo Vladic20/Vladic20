@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Vladic — AI tooling and open source</title>
+  <desc id="description">An editorial title page with an excerpt from the merged gptme pull request 7649, adding fixed-strings to Git history search.</desc>
+  <rect x="1" y="1" width="1198" height="358" fill="#F2EFE5" stroke="#C9C4B4" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#304B36"/>
+  <g fill="#292C24" font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="53" font-size="16" font-weight="700" letter-spacing="3">VLADIC20</text>
+    <text x="48" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="700" letter-spacing="-4">Vladic.</text>
+    <text x="52" y="187" font-size="28" font-weight="700" letter-spacing="-0.6">AI tooling &amp; open source</text>
+    <path d="M52 218 H540" stroke="#9D9B8E" stroke-width="1"/>
+    <text x="52" y="253" font-size="20">Building practical tools.</text>
+    <text x="52" y="280" font-size="20">Contributing tested fixes.</text>
+    <text x="52" y="327" font-size="13" letter-spacing="2.2" fill="#5D6056">ENGINEERING NOTEBOOK</text>
+  </g>
+  <path d="M614 38V325" stroke="#B6B1A2" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#292C24">
+    <text x="648" y="53" font-size="14" font-weight="700" letter-spacing="2">SELECTED PATCH / 003</text>
+    <text x="1151" y="53" text-anchor="end" font-size="14" font-weight="700" fill="#304B36">MERGED</text>
+    <text x="648" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="700">gptme #7649</text>
+    <text x="648" y="121" font-size="17" fill="#5D6056">Git history search · dataset export</text>
+    <rect x="648" y="143" width="503" height="110" fill="#E5E1D2" stroke="#C9C4B4"/>
+    <rect x="648" y="180" width="503" height="37" fill="#D6E4D0"/>
+    <rect x="648" y="180" width="4" height="37" fill="#304B36"/>
+    <g font-family="'Courier New', monospace" font-size="21">
+      <text x="668" y="169" fill="#626358">  "HEAD",</text>
+      <text x="668" y="205" fill="#304B36" font-weight="700">+ "--fixed-strings",</text>
+      <text x="668" y="241" fill="#626358">  *grep_args,</text>
+    </g>
+    <text x="648" y="282" font-size="16">Session IDs like release[2] are now matched literally.</text>
+    <text x="648" y="327" font-size="13" letter-spacing="1.8" fill="#5D6056">29 DEC 2026</text>
+    <text x="1151" y="327" text-anchor="end" font-size="13" fill="#5D6056">01 / OPEN SOURCE</text>
+  </g>
+</svg>
