@@ -2,7 +2,7 @@
 
 I’m Vladic. I build AI tooling, orchestrate agents, and contribute reproducible fixes to open-source software. I care about practical AI access, robust developer tools, and well-tested changes.
 
-[AI Free Radar](https://global-ai-free-radar.vercel.app/en) · [X](https://x.com/Vladic_ETH) · [Threads](https://www.threads.com/@vladic_zsc) · [Telegram](https://t.me/myzavodai)
+[AI Free Radar](https://global-ai-free-radar.vercel.app/en) · [X](https://x.com/Vladic_ETH) · [Threads](https://www.threads.com/@vladic_zsc) · [Telegram]([https://t.me/myzavodai](https://t.me/+DrrKLo9jv4g5ZGFi?utm_source=threads&utm_medium=social&utm_content=link_in_bio&fbclid=ZgZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZA8yMzgyNjAxMTg2OTczNjcAQ6jGFwGZdzr-Sv4k52dt0iCquvvV5Uqi82WKBOez_tzbvuEGSjs2Ton1kheM3UE3Vg_aem_7dIbD47Bw6ETEooJZ9vcCQ))
 
 ## Selected fixes
 
